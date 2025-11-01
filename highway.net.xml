@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net version="1.9" junctionCornerDetail="5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,500.00,0.00" origBoundary="0.00,0.00,500.00,0.00" projParameter="!"/>
+    
+    <edge id="highway" from="start" to="end" priority="1" numLanes="3" speed="33.33">
+        <lane id="highway_0" index="0" speed="33.33" length="500.00" shape="0.00,0.00 500.00,0.00"/>
+        <lane id="highway_1" index="1" speed="33.33" length="500.00" shape="0.00,3.20 500.00,3.20"/>
+        <lane id="highway_2" index="2" speed="33.33" length="500.00" shape="0.00,6.40 500.00,6.40"/>
+    </edge>
+
+    <junction id="start" x="0.00" y="0.00" type="dead_end"/>
+    <junction id="end" x="500.00" y="0.00" type="dead_end"/>
+</net>

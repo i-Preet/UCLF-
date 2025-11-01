@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!-- Vehicle Type Definition -->
+    <vType id="cav" accel="2.6" decel="4.5" sigma="0.0" length="4.5" 
+           minGap="2.5" maxSpeed="35" speedFactor="1.0" 
+           carFollowModel="CACC" lcStrategic="0" lcCooperative="1.0"/>
+    
+    <!-- Route -->
+    <route id="route0" edges="highway"/>
+    
+    <!-- CAV Vehicles -->
+    <vehicle id="cav_1" type="cav" route="route0" depart="0" 
+             departLane="2" departPos="50" departSpeed="20"/>
+    <vehicle id="cav_2" type="cav" route="route0" depart="0" 
+             departLane="1" departPos="80" departSpeed="18"/>
+    <vehicle id="cav_3" type="cav" route="route0" depart="0" 
+             departLane="0" departPos="100" departSpeed="22"/>
+    <vehicle id="cav_4" type="cav" route="route0" depart="0" 
+             departLane="1" departPos="120" departSpeed="19"/>
+    <vehicle id="cav_5" type="cav" route="route0" depart="0" 
+             departLane="0" departPos="150" departSpeed="21"/>
+</routes>

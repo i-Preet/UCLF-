@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <vType id="cav_obstacle" accel="1.0" decel="4.5" sigma="0.5"
+           length="5.0" minGap="2.5" maxSpeed="33.33" color="1,0,0"/>
+
+    <route id="route0" edges="highway"/>
+
+    <vehicle id="obstacle_1" type="cav_obstacle" route="route0" depart="0"
+             departLane="2" departPos="200">
+        <stop lane="highway_2" endPos="200" duration="1000"/>
+    </vehicle>
+
+</additional>
